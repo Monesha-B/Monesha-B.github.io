@@ -308,6 +308,9 @@
     .slide-enter-content > *:nth-child(9) { animation-delay: 0.45s; }
     .slide-enter-content > *:nth-child(10) { animation-delay: 0.5s; }
     .slide-enter-content > *:nth-child(11) { animation-delay: 0.55s; }
+    .slide-enter-content > *:nth-child(12) { animation-delay: 0.6s; }
+    .slide-enter-content > *:nth-child(13) { animation-delay: 0.65s; }
+    .slide-enter-content > *:nth-child(14) { animation-delay: 0.7s; }
 
     @media (max-width: 600px) {
       .projects-container {
@@ -445,7 +448,114 @@
         </div>
       </div>
 
-      <!-- 3. Autonomous Multi-Agent System -->
+      <!-- 3. RAG Evaluation System -->
+      <div class="item feature-card" title="RAG Evaluation System — Document Retrieval &amp; Answer Quality Evaluation Engine">
+        <div class="feature-card-top">
+          <div class="item-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <polyline points="9 14 11.5 16.5 16 11.5"></polyline>
+            </svg>
+          </div>
+          <div class="item-content">
+            <div class="text-normal">
+              <a href="https://rag-evaluation-system-demo.streamlit.app/" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">RAG Evaluation System</a>
+            </div>
+            <div class="desc" style="font-style: italic; opacity: 0.65;">Document Retrieval &amp; Answer Quality Engine</div>
+          </div>
+        </div>
+
+        <!-- Proper Verbatim Summary -->
+        <p class="feature-summary">
+          Built a RAG evaluation system to measure document retrieval effectiveness and AI-generated answer quality, developing an interactive Streamlit dashboard that evaluates retrieval relevance, answer similarity, and evidence grounding using automated metrics.
+        </p>
+
+        <!-- Direct Monochrome Action Links -->
+        <div class="feature-links">
+          <a href="https://rag-evaluation-system-demo.streamlit.app/" target="_blank" rel="noopener">
+            <span>Live Demo</span> ↗
+          </a>
+          <span style="opacity: 0.3;">·</span>
+          <a href="https://github.com/Monesha-B/rag-evaluation-system" target="_blank" rel="noopener">
+            <span>GitHub</span> ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- 4. LLM Hallucination Detector -->
+      <div class="item feature-card" title="LLM Hallucination Detector — Claim-Level Document Verification &amp; Grounding Engine">
+        <div class="feature-card-top">
+          <div class="item-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+          </div>
+          <div class="item-content">
+            <div class="text-normal">
+              <a href="https://llm-hallucination-detector-demo.streamlit.app/" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">LLM Hallucination Detector</a>
+            </div>
+            <div class="desc" style="font-style: italic; opacity: 0.65;">Claim-Level Document Verification &amp; Grounding</div>
+          </div>
+        </div>
+
+        <!-- Proper Verbatim Summary -->
+        <p class="feature-summary">
+          Developed an automated AI hallucination detector verifying LLM-generated claims against source documents using TF-IDF passage retrieval, numeric and negation mismatch detection, and optional Gemini semantic review.
+        </p>
+
+        <!-- Direct Monochrome Action Links -->
+        <div class="feature-links">
+          <a href="https://llm-hallucination-detector-demo.streamlit.app/" target="_blank" rel="noopener">
+            <span>Live Demo</span> ↗
+          </a>
+          <span style="opacity: 0.3;">·</span>
+          <a href="https://github.com/Monesha-B/llm-hallucination-detector" target="_blank" rel="noopener">
+            <span>GitHub</span> ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- 5. LLM-as-a-Judge -->
+      <div class="item feature-card" title="LLM-as-a-Judge — Automated AI Response Evaluation Framework">
+        <div class="feature-card-top">
+          <div class="item-icon-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" y1="3" x2="12" y2="21"></line>
+              <polyline points="4 7 12 5 20 7"></polyline>
+              <path d="M4 7l-2.5 6a3 3 0 0 0 5 0L4 7z"></path>
+              <path d="M20 7l-2.5 6a3 3 0 0 0 5 0L20 7z"></path>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+            </svg>
+          </div>
+          <div class="item-content">
+            <div class="text-normal">
+              <a href="https://llm-as-a-judge-demo.streamlit.app/" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">LLM-as-a-Judge</a>
+            </div>
+            <div class="desc" style="font-style: italic; opacity: 0.65;">Automated AI Response Evaluation Framework</div>
+          </div>
+        </div>
+
+        <!-- Proper Verbatim Summary -->
+        <p class="feature-summary">
+          Developed an automated LLM evaluation framework using Google Gemini to compare AI-generated responses against trusted reference documents, with weighted scoring across accuracy, relevance, completeness, clarity, and safety.
+        </p>
+
+        <!-- Direct Monochrome Action Links -->
+        <div class="feature-links">
+          <a href="https://llm-as-a-judge-demo.streamlit.app/" target="_blank" rel="noopener">
+            <span>Live Demo</span> ↗
+          </a>
+          <span style="opacity: 0.3;">·</span>
+          <a href="https://github.com/Monesha-B/llm-as-a-judge" target="_blank" rel="noopener">
+            <span>GitHub</span> ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- 6. Autonomous Multi-Agent System -->
       <a class="item" href="#" title="Autonomous Multi-Agent System">
         <div class="item-icon-box">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
