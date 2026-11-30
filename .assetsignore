@@ -1,0 +1,9 @@
+**/.git
+**/.github
+**/.DS_Store
+**/node_modules
+**/.env*
+Jenkinsfile
+wrangler.jsonc
+.assetsignore
+trigger.txt
